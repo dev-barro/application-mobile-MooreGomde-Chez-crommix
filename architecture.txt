@@ -1,0 +1,44 @@
+lib/
+│
+├── main.dart                     # Point d'entrée de l'application
+├── app/                          # Configuration générale
+│   ├── app.dart                  # MaterialApp / routes
+│   └── theme.dart                # Thèmes et couleurs
+│
+├── core/                         # Utilitaires réutilisables
+│   ├── constants.dart            # Constantes globales (textes, couleurs)
+│   ├── utils/                    # Fonctions générales
+│   └── widgets/                  # Widgets réutilisables
+│
+├── features/                     # Dossiers organisés par "fonctionnalités"
+│   ├── auth/                     # Authentification
+│   │   ├── pages/
+│   │   ├── widgets/
+│   │   └── controllers/
+│
+│   ├── home/                     # Page d'accueil
+│   │   ├── pages/
+│   │   ├── widgets/
+│   │   └── controllers/
+│
+│   ├── lessons/                  # Leçons, contenus d'apprentissage
+│   │   ├── models/               # Modèle d'une leçon
+│   │   ├── pages/
+│   │   ├── widgets/
+│   │   └── controllers/
+│
+│   ├── quiz/                     # Quiz et exercices interactifs
+│   │   ├── models/
+│   │   ├── pages/
+│   │   ├── widgets/
+│   │   └── controllers/
+│
+│   └── settings/                 # Paramètres
+│       ├── pages/
+│       └── controllers/
+│
+├── data/                         # Accès à la base de données, API, etc.
+│   ├── services/                 # Firebase, API, etc.
+│   └── repositories/            # Repositories de données
+│
+└── models/                       # Modèles globaux partagés
